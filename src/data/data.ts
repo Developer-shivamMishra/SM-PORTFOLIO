@@ -48,6 +48,7 @@ export type TechStackIcon =
   | "html"
   | "css"
   | "cpp"
+  | "python"
   | "react"
   | "tailwind"
   | "nodejs"
@@ -84,6 +85,7 @@ export const techStack: TechStackGroup[] = [
       { name: "HTML", icon: "html" },
       { name: "CSS", icon: "css" },
       { name: "C++", icon: "cpp" },
+      { name: "Python", icon: "python" },
     ],
   },
   {
@@ -149,10 +151,11 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: "InterviewPack",
-  tech: " REACT • TAILWIND • NODE.JS • MONGODB • AI • REDIS",
+    tech: "REACT • TAILWIND • NODE.JS • MONGODB • REDIS • GEMINI AI • PUPPETEER",
     desc:
-      "AI-powered career prep that analyzes resumes, matches roles, finds skill gaps, and builds personalized interview practice—with technical and behavioral questions tailored to your resume and target role.",
+      "All-in-one AI placement & interview SaaS for students - featuring timed voice mock interviews with live AI follow-ups & Hire Scorecards, Project Defense & 10-Q OA quizzes, a 3-template ATS Resume & Cover Letter PDF studio, placement tracker, and live payments.",
     liveLink: "https://interviewpack.site",
+    image: "/interviewpack.png",
   },
   {
     name: "DevNexus",

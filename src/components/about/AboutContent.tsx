@@ -83,19 +83,18 @@ export default function AboutContent() {
               <strong className="font-semibold text-foreground">
                 {profile.name}
               </strong>
-              , a {profile.role.toLowerCase()} who enjoys building full-stack
-              products, shipping real projects, and learning in public. I care
-              about clean architecture, dependable backends, and interfaces
-              that stay out of the way.
+              , a {profile.role.toLowerCase()} focused on building full-stack
+              web products from idea to production. Most of my work sits around
+              Node.js backends, React frontends, and making complex workflows
+              feel fast and straightforward to use.
             </p>
             <p>
-              Lately I&apos;m going deeper on{" "}
-              <strong className="font-semibold">AI</strong> —{" "}
+              Recently, I&apos;ve been spending my time working with{" "}
               <strong className="font-semibold">LLMs</strong>,{" "}
               <strong className="font-semibold">RAG</strong>, and{" "}
-              <strong className="font-semibold">AI agents</strong> — while
-              keeping my{" "}
-              <strong className="font-semibold">DSA</strong> sharp. I built{" "}
+              <strong className="font-semibold">AI agents</strong> while keeping
+              my <strong className="font-semibold">DSA</strong> fundamentals
+              strong. My latest project is{" "}
               <Link
                 href="https://interviewpack.site"
                 target="_blank"
@@ -103,14 +102,18 @@ export default function AboutContent() {
                 className="font-medium underline decoration-border underline-offset-4 hover:decoration-sky-500"
               >
                 InterviewPack
-              </Link>{" "}
-              to help people prep for roles with resume intelligence and tailored
-              interview practice.
+              </Link>
+              , a live SaaS that helps students prepare for placements with
+              tailored ATS resumes, timed voice mock interviews, and OA
+              practice.
             </p>
             <p>
-              I&apos;m{" "}
-              <strong className="font-semibold">{profile.availability}</strong>{" "}
-              — reach me at{" "}
+              I&apos;m currently open to{" "}
+              <strong className="font-semibold">
+                freelance work and internship roles
+              </strong>
+              . If you&apos;d like to build something together or talk about a
+              role, feel free to email me at{" "}
               <Link
                 href={`mailto:${profile.email}`}
                 className="font-medium underline decoration-border underline-offset-4 hover:decoration-sky-500"
@@ -140,15 +143,15 @@ export default function AboutContent() {
             <ul className={`space-y-2 text-sm text-muted-foreground ${mono}`}>
               <li>
                 <span className="text-sky-600 dark:text-sky-400">*</span>{" "}
-                {profile.availability}
+                building &amp; scaling InterviewPack
               </li>
               <li>
                 <span className="text-sky-600 dark:text-sky-400">*</span>{" "}
-                learning LLMs, RAG, and AI agents in production
+                working with LLMs, RAG, and AI agents
               </li>
               <li>
                 <span className="text-sky-600 dark:text-sky-400">*</span>{" "}
-                open to freelance, internships, and collaboration
+                open to freelance and internship roles
               </li>
             </ul>
           </SidebarSection>
