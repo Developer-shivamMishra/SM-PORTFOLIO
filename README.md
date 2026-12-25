@@ -1,11 +1,17 @@
-Shivam Mishra - Portfolio
+# Shivam Mishra - Portfolio
 
-Hi! I'm Shivam Mishra, a  software developer ッ who's always ready to explore new things. I actively contribute to open source, build real-world projects, and continuously sharpen my DSA skills.
+Hi! I'm Shivam Mishra, a software developer. I build full-stack web apps and AI features.
 
-## About This Portfolio
+Live site: https://www.shivamport.online
 
-A modern, minimalist portfolio built with Next.js 15, featuring smooth theme switching, animated backgrounds, and responsive design.
+## About this portfolio
 
-Built with TypeScript, Tailwind CSS, and next-themes for an elegant dark/light mode experience.
+Built with Next.js 15, TypeScript, Tailwind CSS and next-themes, with light and dark modes.
 
+## Adding a project
 
+Edit the `projects` list in `src/data/data.ts`. When a project goes live, set `status` to `"live"`, add its `liveLink`, and put a screenshot in `public/` as its `image`.
+
+## Credits
+
+Based on a portfolio template by [Sk Akram](https://github.com/akramcodez), used under the MIT License. See `LICENSE`.
