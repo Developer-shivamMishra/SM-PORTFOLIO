@@ -46,7 +46,7 @@ const thasadith = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.shivamishra.com"),
+  metadataBase: new URL("https://www.shivamport.online"),
   title: "Shivam Mishra",
   description: "Hey! I'm Shivam Mishra, Software Developer",
   keywords: [
@@ -76,16 +76,8 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Shivam Mishra Portfolio",
     description: "Shivam Mishra - Software Developer",
-    url: "https://www.shivamishra.com",
+    url: "https://www.shivamport.online",
     siteName: "Shivam Mishra",
-    images: [
-      {
-        url: "https://shivam-ecru-eight.vercel.app//profile-image.jpg?v=2",
-        width: 1200,
-        height: 630,
-        alt: "Sk Akram Portfolio",
-      },
-    ],
     locale: "en_US",
     type: "website",
   },
@@ -94,8 +86,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Shivam Mishra Portfolio",
     description: "Shivam Mishra - Software Developer",
-    images: ["https://shivam-ecru-eight.vercel.app/profile-image.jpg?v=2"],
-    creator: "@shivamdev",
+    creator: "@cheaf25master",
   },
 
   category: "Technology",

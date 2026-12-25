@@ -59,7 +59,7 @@ function TechPill({ name, icon }: { name: string; icon: TechStackIcon }) {
 
   return (
     <span
-      className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-zinc-950/50 px-2.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:border-white/15 sm:text-sm"
+      className="inline-flex items-center gap-2 rounded-lg border border-border bg-secondary px-2.5 py-1.5 text-xs font-medium text-foreground sm:text-sm dark:bg-zinc-950/50"
     >
       <Icon className={cn("h-4 w-4 shrink-0", className)} aria-hidden />
       {name}
@@ -80,7 +80,7 @@ export default function TechStack() {
             className={cn(
               "flex flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:gap-6 sm:px-5",
               index < techStack.length - 1 &&
-                "border-b border-dotted border-white/10",
+                "border-b border-dotted border-border",
             )}
           >
             <p className="shrink-0 text-sm text-muted-foreground sm:w-40 md:w-44">
